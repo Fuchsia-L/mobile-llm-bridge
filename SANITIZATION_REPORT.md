@@ -184,7 +184,7 @@ Same set of replacements as MACRODROID.md.
 
 | File | Purpose |
 |---|---|
-| `LICENSE` | MIT, © 2026 Liu Siyan |
+| `LICENSE` | MIT, © 2026 Fuchsia-L |
 | `ARCHITECTURE.md` | Public-facing architecture doc, replacing the private `CLAUDE.md` |
 | `SANITIZATION_REPORT.md` | This file |
 
