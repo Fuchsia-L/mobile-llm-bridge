@@ -15,7 +15,7 @@ real source / docs / config.
 
 | Pattern | Result |
 |---|---|
-| `iris\|lux\|fuchsia\|刘思雁\|fuchsia-l\|nightfall\|shame-lux\|lumi` (case-insensitive) | **0 hits** |
+| `iris\|lux\|fuchsia\|<real-name>\|fuchsia-l\|nightfall\|shame-lux\|lumi` (case-insensitive) | **0 hits** |
 | `梯度下降\|局部最优\|epoch0\|EpochZero` (case-insensitive) | 0 hits in real files (6 in SANITIZATION_REPORT only) |
 | `45\.76\|Vultr\|Tokyo\|/opt/shame-lux\|D:\\_AI\|/d/_AI` | 0 hits in real files (6 in SANITIZATION_REPORT only) |
 | `@IRIS\|IRIS_have_this\|sleep_bot` | 0 hits |

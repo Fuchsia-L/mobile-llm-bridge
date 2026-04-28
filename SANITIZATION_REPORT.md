@@ -191,7 +191,7 @@ Same set of replacements as MACRODROID.md.
 ## Sanity-check results
 
 ```
-$ grep -rEi "iris|lux|fuchsia|刘思雁|45\.76|epoch0|shame-lux|nightfall|小红书|B站|抖音" \
+$ grep -rEi "iris|lux|fuchsia|<real-name>|45\.76|epoch0|shame-lux|nightfall|小红书|B站|抖音" \
        --exclude=SANITIZATION_REPORT.md D:/_PROJECTS/mobile-llm-bridge
 (empty)
 ```
