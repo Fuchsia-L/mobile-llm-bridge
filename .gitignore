@@ -1,0 +1,12 @@
+node_modules/
+.env
+data/
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Internal context (project-private)
+CLAUDE.md
+docs/internal-*.md
+

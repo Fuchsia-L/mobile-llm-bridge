@@ -1,0 +1,22 @@
+{
+  "name": "mobile-llm-bridge",
+  "version": "0.0.1",
+  "description": "Android phone event → public reverse proxy → local Fastify → LLM agent → Telegram bot pipeline",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning src/server.js",
+    "dev": "node --no-warnings=ExperimentalWarning --watch src/server.js",
+    "test-tg": "node --no-warnings=ExperimentalWarning scripts/test-tg-send.js",
+    "test-news": "node --no-warnings=ExperimentalWarning scripts/test-news.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "dotenv": "^16.4.0",
+    "fastify": "^4.28.0"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}
